@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- navbar start -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Start bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">about</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            shop
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">all products</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">popular item</a></li>
+
+                            <li><a class="dropdown-item" href="#">new arrivels</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+
+                    <button class="btn btn-outline-dark" type="submit">
+                        <i class="bi bi-cart"></i>
+                        cart
+
+                        <span class="badge text-bg-dark rounded-circle">0</span>
+
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- nav bar end -->
+
+    <!-- banner section start -->
+    <!-- <div class="bg-dark text-center p-5">
+        <h1 class="text-white fw-bolder">SHOP IN STYLE</h1>
+        <H6 class="text-secondary">With this shop homepage template</H6>
+    </div> -->
+    <!-- banner section end -->
+
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner container">
+            <div class="carousel-item active" data-bs-interval="1000">
+                <img src="https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>First slide label</h5>
+                    <p>Some representative placeholder content for the first slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item"data-bs-interval="1000">
+                <img src="https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item"data-bs-interval="1000">
+                <img src="https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Third slide label</h5>
+                    <p>Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!--first row card list start -->
+
+    <div class="container d-flex justify-content-evenly my-4">
+
+        <!-- card-1 -->
+        <div class="card" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="card-body p-5">
+                <h5 class="card-title">Fancy product</h5>
+                <p class="card-text">$40.00-$80.00</p>
+                <!-- <a href="#" class="btn btn-primary">view options</a> -->
+                <button class="border-dark">View options</button>
+            </div>
+        </div>
+        <!-- card-1 end -->
+
+        <!-- card-2 -->
+        <div class="card position-relative" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="position-absolute bg-dark text-white top-0 end-0 p-2 badge my-2 mx-2">sale</div>
+            <div class="card-body p-5">
+                <h5 class="card-title">Special Item</h5>
+                <span class="text-warning">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <p class="card-text"><del>$20.00</del> $18.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-2 end -->
+
+        <!-- card-3 -->
+        <div class="card position-relative" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="position-absolute bg-dark text-white top-0 end-0 p-2 badge my-2 mx-2">sale</div>
+
+            <div class="card-body p-5">
+                <h5 class="card-title">Sale Item</h5>
+                <p class="card-text"><del>$50.00</del>$25.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-3 end -->
+
+        <!-- card-4 -->
+        <div class="card" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="card-body p-5">
+                <h5 class="card-title">Popular Item</h5>
+                <span class="text-warning">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <p class="card-text">$40.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-4 end -->
+
+    </div>
+
+    <!-- first row card list -->
+
+    <!-- second row card list -->
+
+
+    <div class="container d-flex justify-content-evenly my-4">
+
+        <!-- card-1 -->
+        <div class="card position-relative" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="position-absolute bg-dark text-white top-0 end-0 p-2 badge my-2 mx-2">sale</div>
+            <div class="card-body p-5">
+                <h5 class="card-title">Sale Item</h5>
+                <p class="card-text"><del>$50.00</del>$25.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-1 end -->
+
+        <!-- card-2 -->
+        <div class="card" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="card-body p-5">
+                <h5 class="card-title">Fancy Product</h5>
+                <p class="card-text">$120.00-$280.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-2 end -->
+
+        <!-- card-3 -->
+        <div class="card position-relative" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="position-absolute bg-dark text-white top-0 end-0 p-2 badge my-2 mx-2">sale</div>
+            <div class="card-body p-5">
+                <h5 class="card-title">Special Item</h5>
+                <span class="text-warning">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <p class="card-text"><del>$20.00</del>$18.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-3 end -->
+
+        <!-- card-4 -->
+        <div class="card" style="width: 20%;">
+            <img src="	https://dummyimage.com/450x300/dee2e6/6c757d.jpg" class="card-img-top" alt="...">
+            <div class="card-body p-5">
+                <h5 class="card-title">Popular Item</h5>
+                <span class="text-warning">
+                    <i class="fa-solid fa-star "></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <p class="card-text">$40.00</p>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                <button class="border-dark">add to cart</button>
+            </div>
+        </div>
+        <!-- card-4 end -->
+
+    </div>
+
+    <!--  second rowcard list end -->
+
+    <!-- footer section start -->
+    <footer class="bg-dark p-5 text-center my-5 ">
+        <h6 class="text-white">Copyright © Your Website 2023</h6>
+    </footer>
+
+    <!-- footer section end -->
+
+</body>
+
+</html>
